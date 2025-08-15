@@ -32,8 +32,7 @@
             <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
                 <ul class="nav navbar-nav navbar-right">
                     <li><a href="#top">回頂端</a></li>
-		    <li><a href="#demo1">摘要</a></li>
-		    <li><a href="#demo2">引用文獻</a></li>
+		            <li><a href="#demo1">摘要</a></li>
                     <li><a href="#demo3">示範</a></li>
                     <li><a href="#demo4">影片</a></li>	
                 </ul>
@@ -52,7 +51,7 @@
             <div class="row">
                 <div class="col-lg-12" style="height:300px;">
                     <div class="intro-message" style="position: relative;padding-top: 0%;padding-bottom: 70%;">
-                        <h1>論文題目</h1>
+                        <h1>電腦斷層半自動影像分割標註技術開發</h1>
                         <ul class="list-inline intro-social-buttons">
                             <li>
                                 <a href="demo.html" class="btn btn-default btn-lg"> 
@@ -61,7 +60,7 @@
                             </li>
 			    <li>
 				<!-- 使用 姓名貼紙產生器(彭) https://howlemon.github.io/ct2022s/hw02/index.html 製作姓名 SVG-->
-				<img src="https://raw.githubusercontent.com/t109598054/VR360_classroom/e00c28d19318a4c965b677af5bd7f2dbd4b8dd1d/img/svg/fang.svg" width="100" />
+				<img src="./img/name.svg" width="100" />
 			    </li>
                         </ul>
                     </div>
@@ -82,11 +81,22 @@
                     <hr class="section-heading-spacer">
                     <div class="clearfix"></div>
 			<h2 class="section-heading">摘要</h2>
-			<p class="lead">內文內文內文內文內文內文內文內文內文內文</p>
+			<p class="lead">心血管疾病為全球主要死因之一，早期診斷與精確評估對其治療與預後具有關鍵影響。
+                            隨著醫學影像與人工智慧技術的發展，深度學習已逐漸應用於心臟影像分割與分析領域。
+                            然而，深度學習模型的效能高度依賴大量高品質的標註資料，
+                            而心臟電腦斷層影像之公開標註資料仍極為有限。
+                            本研究旨在建構一套適用於心臟電腦斷層影像之半自動結構標註流程，
+                            以協助建立具一致性與臨床價值的標註資料集。
+                            本研究首先使用研究室開發之深度學習分割插件進行初步心臟肌肉區域分割。
+                            隨後，透過 3D Slicer 進行人工修正與細部結構標註，並制定明確之結構標註準則，
+                            涵蓋主動脈瓣、心房、心室、心耳及血管管壁等重要心臟解剖區域。
+                            本研究之半自動標註流程能有效提升效率並減少標註誤差，
+                            為心臟結構資料集的建構提供實用工具，亦可作為後續深度學習模型訓練與臨床應用的重要基礎。
+                            未來期望藉由此方法推動心臟醫學影像資料的規模化建立，緩解醫療資料短缺問題，並促進智慧醫療發展。</p>
                 </div>
                 <div class="col-lg-5 col-lg-offset-2 col-sm-6">
 					<br><br><br>
-                    <img class="img-responsive" src="img/dog.png" alt="">
+                    <img class="img-responsive" src="img/abstract.png" alt="">
                 </div>
             </div>
         </div>
@@ -94,25 +104,7 @@
     </div>
     <!-- /.content-section-a -->
 
-    <a  name="demo2"></a>	
-	<div class="content-section-a">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-5 col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading">引用文獻</h2>
-			<p class="lead">內文內文內文內文內文內文內文內文內文內文</p>
-                </div>
-                <div class="col-lg-5 col-lg-offset-2 col-sm-6">
-		    <br><br><br>
-                    <img class="img-responsive" src="img/ipad.png" alt="">
-                </div>
-            </div>
-        </div>
-        <!-- /.container -->
-    </div>
-    <!-- /.content-section-a -->
+    
 	
     <a name="demo3"></a>
 	<div class="content-section-a">
@@ -122,11 +114,13 @@
                     <hr class="section-heading-spacer">
                     <div class="clearfix"></div>
 			<h2 class="section-heading">示範</h2>
-			<p class="lead">內文內文內文內文內文內文內文內文內文內文</p>
-                </div>
-                <div class="col-lg-5 col-lg-offset-2 col-sm-6">
-		    <br><br><br>
-                    <img class="img-responsive" src="img/phones.png" alt="">
+
+            </div>
+                <div class="col-lg-5 col-sm-6">
+			<br><br><br>
+			<video width="800" height="450" controls>
+			  <source src="./video/Scissors.mp4" type="video/mp4">
+			</video>
                 </div>
             </div>
         </div>
@@ -142,14 +136,11 @@
                     <hr class="section-heading-spacer">
                     <div class="clearfix"></div>
 			<h2 class="section-heading">影片</h2>
-			<p class="lead">內文內文內文內文內文內文內文內文內文內文</p>
+			
                 </div>
-                <div class="col-lg-5 col-lg-offset-2 col-sm-6">
+                <div class="col-lg-5 col-sm-6">
 			<br><br><br>
-			<video width="400" controls>
-			  <source src="./video/mov_bbb.mp4" type="video/mp4">
-			  Your browser does not support HTML video.
-			</video>
+			<iframe width="800" height="450" src="https://www.youtube.com/embed/gsiA_Uvt6bs?si=_ErPq-m-EtYasifi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 </div>
             </div>
         </div>
